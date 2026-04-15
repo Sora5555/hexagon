@@ -1,0 +1,179 @@
+body {
+    font-family: "Nunito", sans-serif;
+    font-weight: 400;
+    height: 100vh;
+    color: #333;
+    background-image: linear-gradient(to top left, #753682 0%, #bf2e34 100%);
+}
+.game-container {
+    display: flex;
+    width: 80%;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 2rem;
+    margin-inline: auto;
+    margin-bottom: 2rem;
+    margin-top: 1rem;
+    background-color: rgba(255, 255, 255, 0.35);
+    backdrop-filter: blur(200px);
+    filter: blur();
+    box-shadow: 0 3rem 5rem rgba(0, 0, 0, 0.25);
+    border-radius: 9px;
+    padding-block: 1rem;
+}
+.main-area {
+    display: flex;
+    justify-content: space-around;
+    width: 80%;
+    align-items: center;
+}
+.main-area > section {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 2rem;
+    text-align: center;
+}
+.ability {
+    position: absolute;
+    top: 25rem;
+}
+.current {
+    background-color: #c7365f;
+    opacity: 0.8;
+    border-radius: 9px;
+    color: #fff;
+    width: 100%;
+    padding-block: 1.3rem;
+    padding-inline: 1.8rem;
+    text-align: center;
+    transition: all 0.75s;
+}
+
+.current-label {
+    text-transform: uppercase;
+    margin-bottom: 1rem;
+    font-size: 1rem;
+    color: #ddd;
+}
+
+.current-score {
+    font-size: 3.5rem;
+}
+.btn {
+    color: #444;
+    background: none;
+    border: none;
+    font-family: inherit;
+    text-transform: uppercase;
+    cursor: pointer;
+    font-weight: 400;
+    transition: all 0.2s;
+
+    background-color: white;
+    background-color: rgba(255, 255, 255, 0.6);
+    backdrop-filter: blur(10px);
+
+    padding-inline: 1rem;
+    padding-block: 0.8rem;
+    border-radius: 50rem;
+    box-shadow: 0 1.75rem 3.5rem rgba(0, 0, 0, 0.1);
+}
+.score {
+    font-size: 2rem;
+    font-weight: 300;
+    color: #c7365f;
+    margin-bottom: auto;
+}
+.giliran-main {
+    border: none;
+    color: #444;
+    text-align: center;
+    padding: 10px;
+    width: 190px;
+    text-transform: uppercase;
+    background-color: white;
+    background-color: rgba(255, 255, 255, 0.6);
+    backdrop-filter: blur(10px);
+    border-radius: 50rem;
+    box-shadow: 0 1.75rem 3.5rem rgba(0, 0, 0, 0.1);
+}
+.disable {
+    background: gray;
+}
+#score {
+    position: absolute;
+    top: 10vh;
+    font-size: 3rem;
+}
+.animate {
+    animation: shrink 2s ease-in;
+}
+
+.table-container {
+    width: 100%;
+    align-items: center;
+    text-align: center;
+    align-items: center;
+    height: 100vh;
+    flex-direction: column;
+    position: relative;
+    margin-top: 2rem;
+}
+.table-container > table {
+    color: #eaeaea;
+    width: 80%;
+    border-collapse: collapse;
+    margin-inline: auto;
+}
+.leaderboard-thead {
+    background-color: rgba(255, 255, 255, 0.35);
+    backdrop-filter: blur(200px);
+    filter: blur();
+    box-shadow: 0 3rem 5rem rgba(0, 0, 0, 0.25);
+    border-radius: 9px;
+}
+.leaderboard-thead > tr > th:nth-child(1) {
+    padding-block: 1.2rem;
+    border-radius: 10px 0px 0px 10px;
+}
+.leaderboard-thead > tr > th:nth-child(3) {
+    padding-block: 1.2rem;
+    border-radius: 0px 10px 10px 0px;
+}
+.table-container > table > tbody {
+    color: white;
+    text-align: center;
+}
+.table-container > table > tbody > tr > td {
+    padding-block: 1rem;
+}
+.result-table {
+    border-collapse: collapse;
+    position: fixed;
+    bottom: 0;
+    left: 10%;
+    text-align: center;
+    width: 80%;
+    margin-inline: auto;
+    background-color: rgba(255, 255, 255, 0.35);
+    backdrop-filter: blur(200px);
+    filter: blur();
+    box-shadow: 0 3rem 5rem rgba(0, 0, 0, 0.25);
+    border-radius: 9px;
+    color: #eaeaea;
+    border-radius: 10px;
+}
+.result-table > tbody > tr > td,
+th {
+    padding-block: 1.2rem;
+}
+.leaderboard-header {
+    margin-block: 2rem;
+    color: white;
+}
+.mobile-message {
+    display: none;
+}

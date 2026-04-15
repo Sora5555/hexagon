@@ -1,0 +1,188 @@
+body {
+    background: rgb(12, 57, 75);
+    color: white;
+}
+nav {
+    background: black !important;
+    color: white;
+}
+.game-container {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-around;
+    height: 85.6vh;
+}
+.arena {
+    display: flex;
+    width: 100%;
+    justify-content: space-around;
+    align-items: center;
+    margin-inline: auto;
+    height: 100%;
+}
+.arena > div {
+    flex: 1;
+    text-align: center;
+}
+.user-choices {
+    position: absolute;
+    top: 15rem;
+    left: 11.5rem;
+    display: flex;
+    list-style: none;
+    gap: 1rem;
+    flex-direction: column;
+}
+.user-choices > ul {
+    display: flex;
+    list-style: none;
+    justify-content: space-around;
+    gap: 2rem;
+}
+.ability {
+    position: absolute;
+    display: flex;
+    list-style: none;
+    justify-content: center;
+    justify-self: center;
+    width: 20%;
+    top: 28rem;
+    left: 10.8rem;
+    gap: 2rem;
+    flex-direction: column;
+}
+.ability > ul {
+    display: flex;
+    list-style: none;
+    justify-content: space-around;
+    gap: 2rem;
+}
+
+.player-side {
+    background: rgb(21, 72, 92);
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    vertical-align: middle;
+}
+.enemy-side {
+    background: rgb(185, 63, 63);
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    vertical-align: middle;
+}
+.result,
+.current_score {
+    position: absolute;
+    left: 41%;
+    top: 10rem;
+    width: 17%;
+    background: white;
+    border-radius: 10px;
+    padding-inline: 2rem;
+    padding-block: 1.2rem;
+}
+.current_score {
+    top: 34rem;
+}
+.ui {
+    background: white;
+    width: 100%;
+    text-align: center;
+    color: black;
+}
+button {
+    background: none;
+    color: white;
+    border-radius: 10px;
+    border-style: none;
+    padding-inline: 2rem;
+    padding-block: 0.6rem;
+    font-size: 1rem;
+    border: 1px solid black;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+button:hover {
+    background: white;
+    color: black;
+}
+.ability-active {
+    background: white;
+    color: black;
+}
+.disable {
+    background: gray;
+}
+#score {
+    position: absolute;
+    top: 10vh;
+    font-size: 3rem;
+}
+.animate {
+    animation: shrink 2s ease-in;
+}
+
+.table-container {
+    width: 100%;
+    align-items: center;
+    text-align: center;
+    align-items: center;
+    height: 100vh;
+    flex-direction: column;
+    position: relative;
+    margin-top: 2rem;
+}
+.table-container > table {
+    color: #eaeaea;
+    width: 80%;
+    border-collapse: collapse;
+    margin-inline: auto;
+}
+.leaderboard-thead {
+    background: rgb(185, 63, 63);
+}
+.leaderboard-thead > tr > th:nth-child(1) {
+    padding-block: 1.2rem;
+    border-radius: 10px 0px 0px 10px;
+}
+.leaderboard-thead > tr > th:nth-child(3) {
+    padding-block: 1.2rem;
+    border-radius: 0px 10px 10px 0px;
+}
+.table-container > table > tbody {
+    color: white;
+    text-align: center;
+}
+.table-container > table > tbody > tr > td {
+    padding-block: 1rem;
+}
+.result-table {
+    border-collapse: collapse;
+    position: fixed;
+    bottom: 0;
+    left: 10%;
+    text-align: center;
+    width: 80%;
+    margin-inline: auto;
+    background: rgb(185, 63, 63);
+    color: #eaeaea;
+    border-radius: 10px;
+}
+.result-table > tbody > tr > td,
+th {
+    padding-block: 1.2rem;
+}
+.leaderboard-header {
+    margin-block: 2rem;
+}
+.mobile-message {
+    display: none;
+}

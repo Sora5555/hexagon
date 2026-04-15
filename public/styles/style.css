@@ -1,0 +1,157 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+a {
+    text-decoration: none;
+}
+nav {
+    display: flex;
+    justify-content: space-between;
+    padding-block: 1rem;
+    background: white;
+    padding-inline: 2rem;
+    align-items: center;
+    font-size: 1.6rem;
+}
+nav > a {
+    color: #43275c;
+    text-decoration: none;
+}
+.nav-title {
+    font-size: 2.6rem;
+}
+.nav-menu {
+    display: flex;
+    gap: 2rem;
+    list-style: none;
+    justify-content: space-around;
+    align-items: center;
+}
+.logout {
+    border-style: none;
+    background: rgb(248, 63, 63);
+    border-radius: 10px;
+    padding: 1rem;
+    font-size: 1.6rem;
+    color: white;
+    cursor: pointer;
+}
+.main-container {
+    height: 85vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 2rem;
+}
+.game-cards-container {
+    display: flex;
+    gap: 2rem;
+    width: 80%;
+    justify-content: center;
+    align-items: center;
+    list-style: none;
+}
+.game-card {
+    background: rgb(104, 102, 102);
+    border-radius: 10px;
+    padding: 1rem;
+    flex: 1;
+    height: 160px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    font-size: 1.6rem;
+}
+.game-card > a {
+    text-align: center;
+}
+.profile-container {
+    display: flex;
+    width: 100%;
+    flex-direction: column;
+    gap: 2rem;
+    justify-content: center;
+    align-items: center;
+    margin-block: 2rem;
+}
+.profile-form {
+    width: 30%;
+    border-radius: 10px;
+    border: 1px solid black;
+    padding: 2rem;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1.6rem;
+}
+.input-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+}
+.input-container > input {
+    border-style: none;
+    border: none;
+    border-bottom: 1px solid black;
+    text-align: center;
+}
+.profile-form > button {
+    border-style: none;
+    background: none;
+    color: black;
+    font-weight: 700;
+    padding-inline: 2rem;
+    padding-block: 0.6rem;
+    border: 1px solid black;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: background 0.4s ease-in;
+}
+.profile-form > button:hover {
+    background: rgb(255, 189, 65);
+}
+.song-section {
+    display: flex;
+    width: 100%;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 2rem;
+    margin-block: 2rem;
+}
+.card-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 2rem;
+    width: 80%;
+}
+.song-card {
+    display: flex;
+    flex: 1;
+    justify-content: center;
+    align-items: center;
+    gap: 2rem;
+    flex-direction: column;
+    border-radius: 10px;
+    border: 1px solid black;
+    padding: 1rem;
+}
+.song-card > form > button {
+    background: rgb(248, 63, 63);
+    border-style: none;
+    border-radius: 10px;
+    padding-inline: 1.6rem;
+    padding-block: 1rem;
+    color: white;
+    font-weight: 700;
+    font-size: 1.2rem;
+    cursor: pointer;
+}
